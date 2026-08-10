@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /sign-in
-Disallow: /sign-up
-Disallow: /builder
-
-Sitemap: https://resume-artisan--boyking6205.replit.app/sitemap.xml
